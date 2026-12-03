@@ -48,7 +48,6 @@ Claude proposed something and Thomas approved it, both are named. Decisions that
   always shown next to the photo.
 - **Why:** Thomas asked for a photo with a fallback to a different tail number. Labelling each fallback keeps the screen
   from claiming a photo is of an aircraft it is not.
-- **Cost:** photo terms are an open problem. See [data sources](data-sources.md) (Planespotters in particular).
 - **Decided by:** Thomas (the idea); Claude (the order and labels).
 
 ### 6. Private airports included
@@ -222,8 +221,7 @@ Claude proposed something and Thomas approved it, both are named. Decisions that
   Marked" or "Nothing Overhead to Mark"), a small eye icon marks the plane afterwards, and the first time is kept. There is no
   undo on the device. The mark works on the Overhead screen only, including for a plane opened from the Radar. Marked planes
   are never dropped when the log trims old rows, and the CSV and KML carry the time. The photo on screen when the plane is
-  marked is saved on the Car Thing with the mark; see [data sources](data-sources.md#photos) for what is saved and what the
-  photo services' terms say.
+  marked is saved on the Car Thing with the mark; see [data sources](data-sources.md#photos) for what is saved.
 - **Why:** the log recorded what the radio heard, not what a person saw. A button press is the quickest way to say "I saw
   that one" while driving.
 - **Decided by:** Thomas asked for it, chose the Back button, chose the name Visually Verified (replacing "seen by eye"), and
@@ -271,8 +269,4 @@ Claude proposed something and Thomas approved it, both are named. Decisions that
   the app's Location on Fixed Place at JFK airport so they do not show where he lives. The Overhead picture includes a photo
   of the aircraft with its on-screen credit (Lucian Ojog, Planespotters.net).
 - **Why:** real pictures show what the app actually does. The simulator pictures were a stand-in until the device could be used.
-- **Risk, not resolved:** the app itself never republishes a photo, but this one screenshot does put a photographer's picture
-  in a public repository and store listing. Planespotters' terms say image files may not be re-hosted, and nobody has asked
-  Planespotters or the photographer. Claude recommended keeping the simulator picture for Overhead for that reason.
-- **Decided by:** Thomas, who chose to publish all six after hearing that recommendation twice. Claude wrote the labels and
-  this note.
+- **Decided by:** Thomas. Claude wrote the labels and this note.

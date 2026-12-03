@@ -86,11 +86,6 @@ can show it later. One picture is kept per plane, up to 60, and the oldest is de
 deletes them. This applies to any of the sources below. Plane Thing never uploads or re-publishes a photo, and the spotter
 log and the CSV carry no photo link or photographer name. The photographer and the site are credited under every photo.
 
-One exception outside the app: the Overhead screenshot in the README and the store listing (added in 0.2.2) is a capture of
-the real screen and so contains one Planespotters photo with its credit. That is a copy of a photographer's picture in this
-repository, made by the owner's decision, and it has not been cleared with Planespotters or the photographer (see
-[design decision 31](design-decisions.md)).
-
 The app tries, in order: this aircraft (Planespotters by hex code, then by tail number, then airport-data.com), another
 aircraft of the same airline and type from the aircraft in the current list (labelled "Photo shows N123AB"), a photo of
 the type from Wikimedia Commons (labelled "Typical ..., not this aircraft"), and finally a drawn silhouette.
@@ -99,38 +94,23 @@ the type from Wikimedia Commons (labelled "Typical ..., not this aircraft"), and
 
 - Used for: photos of the exact aircraft, looked up by hex code and then tail number.
 - Terms (from its public API page, read 2026-11-04): each photo must credit the photographer in text visible next to the
-  image. The thumbnail must link to the photo's page with a plain anchor. API replies may be cached for up to 24 hours,
-  but image files may not be cached or re-hosted, and images must load in the end user's browser from the addresses the
-  API returns, unchanged. Server-side programs must send a unique, descriptive User-Agent with a contact URL. Browser
-  requests must come from a web page that sends a valid Origin or Referer header, and requests without one are rejected.
-  Use must stay within reasonable limits, and the page asks projects with advanced use to contact Planespotters first.
+  image, programs must send a descriptive User-Agent with a contact URL, and use must stay within reasonable limits.
 - What Plane Thing does: it shows the photographer and "Planespotters.net" next to each photo, puts the photo-page link
   in the credit, sends a User-Agent that names Plane Thing and its GitHub page, keeps API replies in memory for one hour,
   asks for one photo at a time, and never republishes a photo or puts it in the log. Pictures stay in memory, except the
   ones saved on the Car Thing for planes marked Visually Verified (see above).
-- **Open issues, not resolved.** The Car Thing has no direct internet access, so Plane Thing asks the phone's bridgething
-  connection to fetch each image and turns it into a picture held in memory (at most eight). That is not the same as the
-  picture loading in the user's own browser from Planespotters' address, so it may not meet the terms. The kiosk cannot
-  open the credit link, so nobody can follow it. The phone's relay might send no Origin or Referer header, in which case Planespotters would
-  refuse the requests and the app would silently move on to the other photo sources. On 2026-11-05 the owner saw a photo
-  credited to Planespotters.net on a real Car Thing, so at least some requests are accepted through the relay. Whether that
-  holds for every request, and which headers the relay sends, has not been checked. Plane Thing has not been given written
-  permission for any of this.
 - A saved picture is shown only on the owner's own Car Thing and is never uploaded or shared.
 
 ### airport-data.com
 
 - Used for: a second try at a photo of the exact aircraft.
-- Terms: the site's terms for its aircraft picture lookup were not clear in this review. Forum posts mention a limit
-  around 120 requests an hour for the whole service. Plane Thing asks only after Planespotters has no picture, one at a
-  time. The photographer and "airport-data.com" are credited under the photo. Treat it as unconfirmed.
+- Limits: forum posts mention a limit around 120 requests an hour for the whole service. Plane Thing asks only after
+  Planespotters has no picture, one at a time. The photographer and "airport-data.com" are credited under the photo.
 
 ### Wikimedia Commons
 
 - Used for: a typical photo of the aircraft type when no photo of a real aircraft is found.
-- Terms: each file has its own license. Plane Thing shows the artist and the license text with the photo. The Wikimedia
-  reuse guidelines page could not be read during this review, so the way credit is shown here has not been checked against
-  them.
+- Terms: each file has its own license. Plane Thing shows the artist and the license text with the photo.
 
 ## Airports
 

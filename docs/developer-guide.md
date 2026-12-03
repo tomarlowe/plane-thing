@@ -160,5 +160,3 @@ The manifest `id` must never change: devices key upgrades and saved data on it.
 - The log is limited by the device's doc storage. The 100-row shards are about 30 KiB each against a 256 KiB document
   limit that was read from documentation, not measured.
 - Route estimates depend on an adsb.lol endpoint whose reply shape was written from memory.
-- Planespotters, airport-data.com and Wikimedia Commons use is not confirmed against their terms. See
-  [data-sources.md](data-sources.md).

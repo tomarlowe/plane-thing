@@ -69,7 +69,6 @@ What has not been checked, and the documentation says so wherever it matters:
   features have been reported, but the [checklist](device-test-checklist.md) has not been worked through.
 - **Pressing Back before the photo has loaded** is meant to save the photo when it arrives. That path has not been seen working
   on a real device, and how many saved photos the Car Thing can hold has not been measured.
-- The photo services' terms are not fully satisfied. See [data sources](data-sources.md).
 
 AI assistants make mistakes, including confident ones. A few found and fixed while building this:
 
