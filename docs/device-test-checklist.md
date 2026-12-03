@@ -65,8 +65,7 @@ Record the date, the bridgething version, and the phone. Note anything that diff
 ## Photos
 
 - [ ] A photo of the exact aircraft appears, with the photographer and "Planespotters.net" under it.
-- [x] Planespotters answers the app's requests at all. Its terms say requests without an Origin or Referer header are
-      rejected (403), and the phone's relay may send neither. The owner saw a photo credited to Planespotters.net on the
+- [x] Planespotters answers the app's requests at all. The owner saw a photo credited to Planespotters.net on the
       device on 2026-11-05, so at least some requests are accepted. What the app shows when one fails is still unchecked.
 - [ ] An aircraft with no photo shows "Photo shows ..." with another tail of the same airline and type.
 - [ ] A rare aircraft shows a "Typical ..." photo from Wikimedia Commons with the artist and license.

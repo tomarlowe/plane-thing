@@ -89,7 +89,7 @@ These are the owner's own reports, not measurements. No tool recorded them.
 - **Overall.** He reported that it worked well on the road.
 - **Photos.** Photos of the actual aircraft appeared a second or two after a silhouette, and a photo credited to
   Planespotters.net was seen on the device. So at least some Planespotters requests are accepted through the phone's
-  connection. Their terms are still an [open issue](data-sources.md#planespottersnet).
+  connection.
 - **Bluetooth.** The link between the Car Thing and the phone dropped at times. The owner believes this is a bridgething
   matter and not a Plane Thing one. That has not been investigated, and it is his observation, not a finding.
 - **Not covered.** He did not work through the checklist, so nothing else is claimed. Exports, touch, the emergency alert,
@@ -119,8 +119,7 @@ was not installed on a device, so the 0.2.0 results below are taken to apply to 
 ## What has not been tested
 
 - **Live services.** No automated test calls adsb.lol, airplanes.live, adsb.fi, Planespotters, airport-data.com, Wikimedia
-  Commons or the FAA. The owner's drive shows Planespotters answered at least some requests, but its terms remain an
-  [open issue](data-sources.md).
+  Commons or the FAA. The owner's drive shows Planespotters answered at least some requests.
 - **Marking a plane before its photo has loaded.** The app is meant to save the photo when it arrives. That has not been seen
   working on a real device. How many saved photos the Car Thing can hold has not been measured either.
 - **Most of the real device.** Apart from the drives and checks above, nobody has gone through the buttons and dial, the recessed button,
