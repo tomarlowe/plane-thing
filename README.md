@@ -8,11 +8,11 @@ wardriving for Wi-Fi, but for planes: drive around, and the Car Thing shows what
 aircraft you pass. Five screens, one for each button, in bright Material 3 Expressive colors on a black background. It is free,
 has no accounts or API keys, and is open source.
 
-> **Status: early release, lightly tested on a real device.** Version 0.2.2 has been built, type-checked and run in a
+> **Status: early release, lightly tested on a real device.** Version 0.2.3 has been built, type-checked and run in a
 > simulator, and its 165 unit tests pass, but that used made-up data. Its owner drove with version 0.1.0 on a real Car Thing
 > for about a day and reports that it worked well, including photos of the actual aircraft, and on 2026-11-10 he tried the
-> main 0.2.0 features by hand on the same device. Versions 0.2.1 and 0.2.2 change only the store tagline and the pictures, and have not been installed on
-> a real device. That is one person on one device: most of the
+> main 0.2.0 features by hand on the same device. Versions 0.2.1 to 0.2.3 (store tagline, pictures, and uncropped photos) have not been installed on a real
+> device. That is one person on one device: most of the
 > [checklist](docs/device-test-checklist.md) has not been worked through, and exports have not been tried on a real phone.
 > See [what has and has not been tested](docs/testing.md).
 
@@ -21,6 +21,9 @@ has no accounts or API keys, and is open source.
 Plane Thing is for fun and curiosity. Positions can be late, wrong or missing. **It is not for navigation or safety.**
 
 ## Screenshots
+
+Since version 0.2.3 photos are no longer cropped; the pictures below were taken before that and show the older, cropped
+photo layout.
 
 The first six pictures are **real captures from a Car Thing**, taken by the owner on 2026-11-10 with `bun run shot`. The
 app's Location setting was on Fixed Place at JFK airport in New York for these, so they show live traffic around JFK and not
@@ -87,7 +90,7 @@ See [docs/install.md](docs/install.md). Short version: install it from the [brid
 address of the version zip into the companion app's "install from url or file" panel (not yet tested on a real device).
 
 - Catalog address, which the store reads: `https://tomarlowe.github.io/plane-thing/catalog.v1.json`
-- Zip for version 0.2.2: `https://tomarlowe.github.io/plane-thing/r/01a1a8ce-5e3a-71a1-8619-b65be4e9d5d1/0.2.2.zip`
+- Zip for version 0.2.3: `https://tomarlowe.github.io/plane-thing/r/01a1a8ce-5e3a-71a1-8619-b65be4e9d5d1/0.2.3.zip`
 
 ## Known limits
 

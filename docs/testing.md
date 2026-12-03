@@ -95,6 +95,11 @@ These are the owner's own reports, not measurements. No tool recorded them.
 - **Not covered.** He did not work through the checklist, so nothing else is claimed. Exports, touch, the emergency alert,
   the Arrivals screen and the log across restarts are not confirmed.
 
+**Version 0.2.3.** The new photo layout was checked in the simulator only (Overhead with an exact photo and with a type
+photo, and the Visually Verified view). All the simulator's sample photos have the usual shape, so the blurred edges for an
+odd-shaped photo have not been seen, on the simulator or the device. Whether the blur is slow on the Car Thing is not known.
+The README and store pictures were taken with 0.2.0 and show the old, cropped photo layout.
+
 **Version 0.2.2, pictures taken on 2026-11-10.** The owner captured six screens from his Car Thing with `bun run shot`
 (Overhead, Radar, the Radar list, Watchlist, Log & Photos and Arrivals), with the device running the 0.2.0 build and the
 Location setting on Fixed Place at JFK airport. Claude looked at each picture. What they show, and nothing more: the Fixed
