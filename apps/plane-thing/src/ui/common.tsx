@@ -59,17 +59,47 @@ export function Frame({
   return (
     <div className="screen" style={{ padding: '12px 16px 16px', gap: 12 }}>
       <TopStrip active={active} onPick={onPick} />
-      <div style={{ flex: 1, minHeight: 0, display: 'flex', flexDirection: 'column', gap, overflow: 'hidden' }}>{children}</div>
+      <div style={{ flex: 1, minHeight: 0, display: 'flex', flexDirection: 'column', gap, overflow: 'hidden' }}>
+        {children}
+      </div>
       {strip}
     </div>
   );
 }
 
-export function Heading({ icon, title, right, chip }: { icon: ReactNode; title: ReactNode; right?: ReactNode; chip?: ReactNode }) {
+export function Heading({
+  icon,
+  title,
+  right,
+  chip,
+}: {
+  icon: ReactNode;
+  title: ReactNode;
+  right?: ReactNode;
+  chip?: ReactNode;
+}) {
   return (
-    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 26, flex: 'none', padding: '0 4px', gap: 12 }}>
+    <div
+      style={{
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        height: 26,
+        flex: 'none',
+        padding: '0 4px',
+        gap: 12,
+      }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 12, minWidth: 0 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 22, fontWeight: 700, color: '#EAF0FB', minWidth: 0 }}>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 8,
+            fontSize: 22,
+            fontWeight: 700,
+            color: '#EAF0FB',
+            minWidth: 0,
+          }}>
           {icon}
           {title}
         </div>
@@ -103,10 +133,38 @@ export function Chip({ pal, children, style }: { pal: Pal; children: ReactNode; 
 export function Waiting({ title, detail }: { title: string; detail?: string | null }) {
   return (
     <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-      <div style={{ maxWidth: 620, padding: '28px 40px', borderRadius: 44, background: '#9CC4FF', color: '#00315E', textAlign: 'center' }}>
+      <div
+        style={{
+          maxWidth: 620,
+          padding: '28px 40px',
+          borderRadius: 44,
+          background: '#9CC4FF',
+          color: '#00315E',
+          textAlign: 'center',
+        }}>
         <div style={{ fontSize: 34, fontWeight: 800, letterSpacing: -0.5 }}>{title}</div>
         {detail ? <div style={{ marginTop: 8, fontSize: 21, fontWeight: 600, color: '#0A4688' }}>{detail}</div> : null}
       </div>
     </div>
+  );
+}
+
+// 'whole' shows the full photo and fills any spare edge with a blurred copy; 'fill' crops it to the box
+export const PHOTO_FIT: 'whole' | 'fill' = 'whole';
+
+export function PhotoFrame({ src }: { src: string }) {
+  const img: CSSProperties = { position: 'absolute', inset: 0, width: '100%', height: '100%', display: 'block' };
+  if (PHOTO_FIT === 'fill') return <img src={src} alt="" style={{ ...img, objectFit: 'cover' }} />;
+  return (
+    <>
+      <img
+        src={src}
+        alt=""
+        aria-hidden="true"
+        style={{ ...img, objectFit: 'cover', filter: 'blur(12px)', transform: 'scale(1.2)' }}
+      />
+      <div style={{ position: 'absolute', inset: 0, background: 'rgba(0,49,94,0.35)' }} />
+      <img src={src} alt="" style={{ ...img, objectFit: 'contain' }} />
+    </>
   );
 }

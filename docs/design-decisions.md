@@ -270,3 +270,20 @@ Claude proposed something and Thomas approved it, both are named. Decisions that
   of the aircraft with its on-screen credit (Lucian Ojog, Planespotters.net).
 - **Why:** real pictures show what the app actually does. The simulator pictures were a stand-in until the device could be used.
 - **Decided by:** Thomas. Claude wrote the labels and this note.
+
+## Added in version 0.2.3
+
+### 32. Photos shown whole, with blurred edges when the shape does not match
+
+- **Decision:** the photo box on Overhead (360 by 240) and in the Visually Verified view (255 by 170) has the shape of a
+  typical aircraft photo, 3 wide by 2 tall. The photo is scaled to fit inside the box, never cropped. If a photo has a
+  different shape, the spare edges show a blurred, darkened copy of the same photo. The label moved out of the photo to a
+  line above the credit.
+- **Why:** before this, the photo was stretched to fill the box and trimmed: the Overhead box is close to square, so the
+  nose and tail were cut off, and the Visually Verified box is wide and short, so the top of the tail fin and the wheels
+  were cut off. Thomas did not like the cropping.
+- **Options considered:** reshape the box only (B, which would still trim an odd-shaped photo), or reshape it and show odd
+  photos whole with blurred edges (C). Claude drew both as mockups and leaned toward C.
+- **Decided by:** Thomas chose C and may switch to B after using it. Switching is one line: `PHOTO_FIT` in
+  `src/ui/common.tsx` (`'whole'` for C, `'fill'` for B).
+

@@ -1,5 +1,9 @@
 # plane-thing
 
+## 0.2.3
+
+Photos are no longer cropped. On Overhead and in the Visually Verified view of Log & Photos, the photo box now has the shape of a typical photo, so the whole aircraft shows. A photo of an unusual shape is shown whole too, with its empty edges filled by a blurred copy of itself. The photo's label (for example 'Photo of This Aircraft') moved from on top of the photo to the line above the credit. Checked in the simulator only; not yet tried on a real Car Thing, and the blurred edges have not been seen on the device. The README and store pictures still show the old, cropped layout.
+
 ## 0.2.2
 
 The store and README pictures are now real captures from a Car Thing, taken by the owner on 2026-11-10 with the app's Location set to a fixed place at JFK airport. Two README pictures (the Visually Verified bar and the saved photo view) are still from the simulator and say so. The Overhead picture includes a photo credited to Lucian Ojog on Planespotters.net. No change to the app itself: it behaves the same as 0.2.0, and 0.2.2 was not installed on a real Car Thing.
